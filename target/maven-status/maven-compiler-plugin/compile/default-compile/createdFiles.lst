@@ -1,0 +1,8 @@
+ec\edu\espoch\clinica\Clases\Procedimiento.class
+ec\edu\espoch\clinica\Enumeraciones\TipoProcedimiento.class
+ec\edu\espoch\clinica\Clases\Insumo.class
+ec\edu\espoch\clinica\Enumeraciones\Prioridad.class
+ec\edu\espoch\clinica\Clinica.class
+ec\edu\espoch\clinica\Clases\EventoClinico.class
+ec\edu\espoch\clinica\Enumeraciones\EstadoAtencion.class
+ec\edu\espoch\clinica\Clases\Atencion.class
